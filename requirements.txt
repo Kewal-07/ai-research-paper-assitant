@@ -1,0 +1,7 @@
+openai>=1.40.0
+pypdf
+chromadb
+tqdm
+python-dotenv
+arxiv 
+requests

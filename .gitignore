@@ -1,0 +1,14 @@
+# Ignore Python virtual environment
+env/
+venv/
+.venv/
+
+# Ignore environment variables file
+.env
+
+# Ignore macOS junk
+.DS_Store
+
+# Ignore Python cache
+__pycache__/
+*.pyc
